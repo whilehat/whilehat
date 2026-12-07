@@ -1,62 +1,79 @@
 
 <div align="center">
 
-# WHILEHAT
+# 黒 — WHILEHAT
 
-### `while (learning) { keep_building(); }`
+### 闇の中で、知識を探す。
+*Searching for knowledge in the darkness.*
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Linux+Enthusiast+%F0%9F%90%A7;Cybersecurity+Explorer+%F0%9F%94%90;Networking+%26+Systems+Learner;Building+Things+That+Matter." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=FF3B5C&center=true&vCenter=true&width=600&lines=Linux+Enthusiast;Cybersecurity+Explorer;System+%26+Network+Learner;Code.+Learn.+Repeat." />
 
-[![GitHub](https://img.shields.io/badge/GitHub-whilehat-181717?style=for-the-badge&logo=github)](https://github.com/whilehat)
+<img src="https://img.shields.io/badge/OS-Linux-111111?style=flat-square&logo=linux&logoColor=white" />
+<img src="https://img.shields.io/badge/FOCUS-Cybersecurity-FF3B5C?style=flat-square" />
+<img src="https://img.shields.io/badge/LOCATION-Earth-111111?style=flat-square" />
 
 </div>
 
 ---
 
-## `$ whoami`
+## 01. 自己紹介 | ABOUT ME
 
-Hi! I'm an Information Technology student passionate about understanding how computer systems work.
+```bash
+$ whoami
+whilehat
 
+$ interests
+Linux
+Cybersecurity
+Computer Networks
+Operating Systems
+Automation
+
+$ philosophy
+Learn deeply. Build carefully.
+```
+
+- 🎓 Information Technology Student
 - 🐧 Linux and open-source enthusiast
 - 🔐 Exploring cybersecurity
 - 🌐 Learning computer networking
-- 💻 Interested in system administration and backend development
-- ⚡ Building practical projects and experimenting with technology
+- ⚡ Interested in understanding systems from the inside
 
-## `$ tech_stack`
+## 02. 技術 | TECH STACK
 
-### Operating Systems
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
-![CachyOS](https://img.shields.io/badge/CachyOS-1793D1?style=flat-square)
+**Operating Systems**
 
-### Programming
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux)
+![Arch Linux](https://img.shields.io/badge/Arch-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
 
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+**Programming**
 
-## `$ current_focus`
+![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python)
+![C](https://img.shields.io/badge/C-111111?style=for-the-badge&logo=c)
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript)
 
-- Linux system administration
-- Networking fundamentals
-- Cybersecurity and system security
-- Shell scripting and automation
-- Practical technical projects
+**Tools**
 
-## `$ github_stats`
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github)
+
+## 03. 学習中 | CURRENTLY LEARNING
+
+- Linux System Administration
+- Computer Networking
+- Cybersecurity Fundamentals
+- Shell Scripting
+- Operating System Internals
+
+## 04. 統計 | GITHUB STATISTICS
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=whilehat&show_icons=true&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=whilehat&show_icons=true&theme=tokyonight&hide_border=true&title_color=ff3b5c&icon_color=ff3b5c" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=whilehat&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=whilehat&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img src="https://streak-stats.demolab.com?user=whilehat&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=whilehat&theme=tokyonight&hide_border=true&ring=ff3b5c&fire=ff3b5c" />
 
 </div>
 
@@ -64,8 +81,12 @@ Hi! I'm an Information Technology student passionate about understanding how com
 
 <div align="center">
 
-### `sudo make something awesome`
+### 桜 · SAKURA
 
-**Learn • Build • Break • Understand • Repeat**
+**静かに学び、強くなる。**
+
+*Learn quietly. Become stronger.*
+
+`whilehat — 2026`
 
 </div>
