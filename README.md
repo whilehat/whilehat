@@ -1,8 +1,6 @@
 
 <div align="center">
 
-<img src="assets/anime-banner.png" width="100%" />
-
 # 黒の侍 | WHILEHAT
 
 ### 闇を切り裂き、知識を極める。
