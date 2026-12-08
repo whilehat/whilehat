@@ -61,64 +61,15 @@ IT Student | Linux Enthusiast | Cybersecurity Explorer
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-111111?style=flat-square&logo=kalilinux)
 ![Operating Systems](https://img.shields.io/badge/Operating_Systems-111111?style=flat-square)
 
-## 03 | 学習中 — CURRENTLY LEARNING
 
-| Area | Focus |
-|---|---|
-| Linux | System administration and internals |
-| Networking | TCP/IP, DNS, routing |
-| Cybersecurity | Security fundamentals and labs |
-| Operating Systems | Processes, memory, filesystems |
-| Programming | Python and Java |
+### 心を燃やせ。
 
-## 04 | プロジェクト — FEATURED PROJECTS
+*Set your heart ablaze.*
 
-<div align="center">
+**燃え続けろ。**
 
-*Projects are being added as I build and document them.*
+*Keep burning.*
 
-</div>
-
-<!-- Replace the examples below with your real repository names. -->
-
-<!--
-[![Project 1](https://github-readme-stats.vercel.app/api/pin/?username=whilehat&repo=YOUR_REPOSITORY&theme=tokyonight&hide_border=true)](https://github.com/whilehat/YOUR_REPOSITORY)
--->
-
-## 05 | 統計 — GITHUB STATISTICS
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=whilehat&show_icons=true&theme=tokyonight&hide_border=true&title_color=FF3B5C&icon_color=00D9FF&include_all_commits=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=whilehat&layout=compact&theme=tokyonight&hide_border=true&title_color=FF3B5C" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=whilehat&theme=tokyonight&hide_border=true&ring=FF3B5C&fire=FF3B5C&currStreakLabel=00D9FF" />
-
-</div>
-
-## 06 | コントリビューション — CONTRIBUTION SNAKE
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/whilehat/whilehat/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
-
-</div>
-
----
-
-<div align="center">
-
-### 桜のように美しく、侍のように強く。
-
-*Like sakura, be beautiful. Like a samurai, be strong.*
-
-**静かに学び、強くなる。**
-
-*Learn quietly. Become stronger.*
-
-<sub>WHILEHAT © 2026 | Built with curiosity and ☕</sub>
+<sub>WHILEHAT © 2026 | 炎の意志 🔥</sub>
 
 </div>
